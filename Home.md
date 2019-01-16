@@ -1,1 +1,6 @@
-Welcome to the dashboard wiki!
+## Official site
+https://openpitrix.io
+
+
+## Docs
+https://docs.openpitrix.io
